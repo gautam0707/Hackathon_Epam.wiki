@@ -19,6 +19,7 @@ Assuming we have a bunch of Resumes, our product ranks/filters them using machin
 ### Other Requirements for Hackathon:
 * Admin Rights
 * 4 laptops
+* Resumes(min. of 1000 for training our model)
 ---
 
 ## Approach:
