@@ -18,3 +18,6 @@
 - rq==0.5.6
 - SQLAlchemy==1.0.12
 - Werkzeug==0.11.4
+
+#Other Requirements:
+#Microsoft Visual C++ Compiler for Python 2.7
